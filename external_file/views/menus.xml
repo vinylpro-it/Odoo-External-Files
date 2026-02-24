@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Main Menu -->
+    <menuitem id="menu_external_files_root"
+              name="External Files"
+              sequence="10"
+              web_icon="external_file,static/description/icon.png"/>
+
+    <!-- SYSTEM REPORTS Menu -->
+    <menuitem id="menu_system_reports"
+              name="System Reports"
+              parent="menu_external_files_root"
+              sequence="10"/>
+
+    <!-- DATA_TABALES Menu -->
+    <menuitem id="menu_data_tables"
+              name="Data Tables"
+              parent="menu_external_files_root"
+              sequence="20"/>
+
+    <!-- CNC INPUTS Menu -->
+    <menuitem id="menu_cnc_inputs"
+              name="Cnc Inputs"
+              parent="menu_external_files_root"
+              sequence="30"/>
+
+    <!-- CNC INPUTS Submenus -->
+    <menuitem id="menu_casing_cutting"
+              name="Casing"
+              parent="menu_cnc_inputs"
+              action="action_casing_cutting"
+              sequence="10"/>
+
+    <menuitem id="menu_extension_cutting"
+              name="Extensions"
+              parent="menu_cnc_inputs"
+              action="action_extension_cutting"
+              sequence="20"/>
+
+    <menuitem id="menu_frames_cutting"
+              name="Frame"
+              parent="menu_cnc_inputs"
+              action="action_frames_cutting"
+              sequence="30"/>
+
+    <menuitem id="menu_glass_report"
+              name="Glass"
+              parent="menu_cnc_inputs"
+              action="action_glass_report"
+              sequence="40"/>
+
+    <menuitem id="menu_mullion_cutting"
+              name="Mullion Bar"
+              parent="menu_cnc_inputs"
+              action="action_mullion_cutting"
+              sequence="50"/>
+
+    <menuitem id="menu_screen_cutting"
+              name="Screen"
+              parent="menu_cnc_inputs"
+              action="action_screen_cutting"
+              sequence="60"/>
+
+    <menuitem id="menu_stop_cutting"
+              name="Glass Stop"
+              parent="menu_cnc_inputs"
+              action="action_stop_cutting"
+              sequence="70"/>
+
+    <!-- CNC OUTPUTS Menu -->
+    <menuitem id="menu_cnc_outputs"
+              name="Cnc Outputs"
+              parent="menu_external_files_root"
+              sequence="40"/>
+
+    <!-- CNC OUTPUTS Submenus -->
+    <menuitem id="menu_casing_log"
+              name="Casing"
+              parent="menu_cnc_outputs"
+              action="action_casing_log"
+              sequence="10"/>
+
+    <menuitem id="menu_extention_log"
+              name="Extensions"
+              parent="menu_cnc_outputs"
+              action="action_extention_log"
+              sequence="20"/>
+
+    <menuitem id="menu_urban_cutting"
+              name="Frame"
+              parent="menu_cnc_outputs"
+              action="action_urban_cutting"
+              sequence="30"/>
+
+    <menuitem id="menu_opt_label"
+              name="Glass"
+              parent="menu_cnc_outputs"
+              action="action_opt_label"
+              sequence="40"/>
+
+    <menuitem id="menu_wrapping"
+              name="Mullion Bar"
+              parent="menu_cnc_outputs"
+              action="action_wrapping"
+              sequence="50"/>
+
+    <menuitem id="menu_screen_log"
+              name="Screen"
+              parent="menu_cnc_outputs"
+              action="action_screen_log"
+              sequence="60"/>
+
+    <menuitem id="menu_glasstop_log"
+              name="Glass Stop"
+              parent="menu_cnc_outputs"
+              action="action_glasstop_log"
+              sequence="70"/>
+
+    <!-- DATA_TABALES Submenus -->
+    <menuitem id="menu_customer_data"
+              name="Customer Information"
+              parent="menu_data_tables"
+              action="action_customer_data"
+              sequence="10"/>
+
+    <menuitem id="menu_window_types"
+              name="Window Types"
+              parent="menu_data_tables"
+              action="action_window_types"
+              sequence="20"/>
+
+    <menuitem id="menu_window_items"
+              name="Window Items"
+              parent="menu_data_tables"
+              action="action_window_items"
+              sequence="30"/>
+
+    <menuitem id="menu_window_price"
+              name="Windows Price"
+              parent="menu_data_tables"
+              action="action_window_price"
+              sequence="40"/>
+
+    <menuitem id="menu_pane_energy_values"
+              name="Energy Value"
+              parent="menu_data_tables"
+              action="action_pane_energy_values"
+              sequence="50"/>
+
+    <menuitem id="menu_glass_types"
+              name="Glass Types"
+              parent="menu_data_tables"
+              action="action_glass_types"
+              sequence="60"/>
+
+    <menuitem id="menu_griil_types"
+              name="Grill Types"
+              parent="menu_data_tables"
+              action="action_griil_types"
+              sequence="70"/>
+
+    <menuitem id="menu_option_table"
+              name="Option"
+              parent="menu_data_tables"
+              action="action_option_table"
+              sequence="80"/>
+
+    <menuitem id="menu_patio_door"
+              name="Patio Door"
+              parent="menu_data_tables"
+              action="action_patio_door"
+              sequence="90"/>
+
+    <menuitem id="menu_door_option"
+              name="Patio Door Option"
+              parent="menu_data_tables"
+              action="action_door_option"
+              sequence="100"/>
+
+    <menuitem id="menu_gentek_colour"
+              name="Gentek Color"
+              parent="menu_data_tables"
+              action="action_gentek_colour"
+              sequence="110"/>
+
+    <menuitem id="menu_kaycan_colour"
+              name="Kaycan Color"
+              parent="menu_data_tables"
+              action="action_kaycan_colour"
+              sequence="120"/>
+
+    <menuitem id="menu_stain_colour"
+              name="Stain Color"
+              parent="menu_data_tables"
+              action="action_stain_colour"
+              sequence="130"/>
+
+    <menuitem id="menu_misc_items"
+              name="Miscellaneous"
+              parent="menu_data_tables"
+              action="action_misc_items"
+              sequence="140"/>
+
+    <!-- SYSTEM_REPROTS Submenus -->
+    <menuitem id="menu_windows_entry"
+              name="Window Entry"
+              parent="menu_system_reports"
+              action="action_windows_entry"
+              sequence="10"/>
+
+    <menuitem id="menu_quotation_to_order"
+              name="Quotation"
+              parent="menu_system_reports"
+              action="action_quotation_to_order"
+              sequence="20"/>
+
+    <menuitem id="menu_invoice_dates"
+              name="Invoice"
+              parent="menu_system_reports"
+              action="action_invoice_dates"
+              sequence="30"/>
+
+    <menuitem id="menu_payment"
+              name="Payment"
+              parent="menu_system_reports"
+              action="action_payment"
+              sequence="40"/>
+
+    <menuitem id="menu_work_order"
+              name="Workorder"
+              parent="menu_system_reports"
+              action="action_work_order"
+              sequence="50"/>
+
+    <menuitem id="menu_work_order2"
+              name="Workorder 2"
+              parent="menu_system_reports"
+              action="action_work_order2"
+              sequence="60"/>
+
+    <menuitem id="menu_new_orders"
+              name="New Orders"
+              parent="menu_system_reports"
+              action="action_new_orders"
+              sequence="70"/>
+
+</odoo>

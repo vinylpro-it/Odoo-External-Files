@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Invoice Dates Views -->
+    <record id="view_invoice_dates_tree" model="ir.ui.view">
+        <field name="name">external.file.invoice.dates.tree</field>
+        <field name="model">external.file.invoice.dates</field>
+        <field name="arch" type="xml">
+            <list string="Invoice Dates">
+                <field name="order_number"/>
+                <field name="company"/>
+                <field name="invoice_date"/>
+                <field name="invoice_number"/>
+                <field name="live_or_test"/>
+                <field name="original_order_number"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_invoice_dates_form" model="ir.ui.view">
+        <field name="name">external.file.invoice.dates.form</field>
+        <field name="model">external.file.invoice.dates</field>
+        <field name="arch" type="xml">
+            <form string="Invoice Dates">
+                <sheet>
+                    <group>
+                        <field name="order_number"/>
+                        <field name="company"/>
+                        <field name="invoice_date"/>
+                        <field name="invoice_number"/>
+                        <field name="live_or_test"/>
+                        <field name="original_order_number"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_invoice_dates" model="ir.actions.act_window">
+        <field name="name">Invoice Dates</field>
+        <field name="res_model">external.file.invoice.dates</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Payment Views -->
+    <record id="view_payment_tree" model="ir.ui.view">
+        <field name="name">external.file.payment.tree</field>
+        <field name="model">external.file.payment</field>
+        <field name="arch" type="xml">
+            <list string="Payment">
+                <field name="order_number"/>
+                <field name="acct"/>
+                <field name="dealer_name"/>
+                <field name="customer_po"/>
+                <field name="surcharge"/>
+                <field name="sub_total"/>
+                <field name="taxes"/>
+                <field name="deposit"/>
+                <field name="amount_due"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_payment_form" model="ir.ui.view">
+        <field name="name">external.file.payment.form</field>
+        <field name="model">external.file.payment</field>
+        <field name="arch" type="xml">
+            <form string="Payment">
+                <sheet>
+                    <group>
+                        <field name="order_number"/>
+                        <field name="acct"/>
+                        <field name="dealer_name"/>
+                        <field name="customer_po"/>
+                        <field name="surcharge"/>
+                        <field name="sub_total"/>
+                        <field name="taxes"/>
+                        <field name="deposit"/>
+                        <field name="amount_due"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_payment" model="ir.actions.act_window">
+        <field name="name">Payment</field>
+        <field name="res_model">external.file.payment</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Quotation To Order Views -->
+    <record id="view_quotation_to_order_tree" model="ir.ui.view">
+        <field name="name">external.file.quotation.to.order.tree</field>
+        <field name="model">external.file.quotation.to.order</field>
+        <field name="arch" type="xml">
+            <list string="Quotation To Order">
+                <field name="quotation_number"/>
+                <field name="to_order_number"/>
+                <field name="windows_qty"/>
+                <field name="line_qty"/>
+                <field name="opening_qty"/>
+                <field name="user_name"/>
+                <field name="order_date"/>
+                <field name="system"/>
+                <field name="output_date"/>
+                <field name="dealer_name"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_quotation_to_order_form" model="ir.ui.view">
+        <field name="name">external.file.quotation.to.order.form</field>
+        <field name="model">external.file.quotation.to.order</field>
+        <field name="arch" type="xml">
+            <form string="Quotation To Order">
+                <sheet>
+                    <group>
+                        <field name="quotation_number"/>
+                        <field name="to_order_number"/>
+                        <field name="windows_qty"/>
+                        <field name="line_qty"/>
+                        <field name="opening_qty"/>
+                        <field name="user_name"/>
+                        <field name="order_date"/>
+                        <field name="system"/>
+                        <field name="output_date"/>
+                        <field name="dealer_name"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_quotation_to_order" model="ir.actions.act_window">
+        <field name="name">Quotation To Order</field>
+        <field name="res_model">external.file.quotation.to.order</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Windows Entry Views -->
+    <record id="view_windows_entry_tree" model="ir.ui.view">
+        <field name="name">external.file.windows.entry.tree</field>
+        <field name="model">external.file.windows.entry</field>
+        <field name="arch" type="xml">
+            <list string="Windows Entry">
+                <field name="order_number"/>
+                <field name="quotation_number"/>
+                <field name="windows_qty"/>
+                <field name="line_qty"/>
+                <field name="opening_qty"/>
+                <field name="user_name"/>
+                <field name="order_date"/>
+                <field name="system"/>
+                <field name="output_date"/>
+                <field name="dealer_name"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_windows_entry_form" model="ir.ui.view">
+        <field name="name">external.file.windows.entry.form</field>
+        <field name="model">external.file.windows.entry</field>
+        <field name="arch" type="xml">
+            <form string="Windows Entry">
+                <sheet>
+                    <group>
+                        <field name="order_number"/>
+                        <field name="quotation_number"/>
+                        <field name="windows_qty"/>
+                        <field name="line_qty"/>
+                        <field name="opening_qty"/>
+                        <field name="user_name"/>
+                        <field name="order_date"/>
+                        <field name="system"/>
+                        <field name="output_date"/>
+                        <field name="dealer_name"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_windows_entry" model="ir.actions.act_window">
+        <field name="name">Windows Entry</field>
+        <field name="res_model">external.file.windows.entry</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Work Order 2 Views -->
+    <record id="view_work_order2_tree" model="ir.ui.view">
+        <field name="name">external.file.work.order2.tree</field>
+        <field name="model">external.file.work.order2</field>
+        <field name="arch" type="xml">
+            <list string="Work Order 2">
+                <field name="order_number"/>
+                <field name="po"/>
+                <field name="tag"/>
+                <field name="dealer"/>
+                <field name="order_date"/>
+                <field name="due_date"/>
+                <field name="window_description"/>
+                <field name="description"/>
+                <field name="qty"/>
+                <field name="line_1"/>
+                <field name="note"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_work_order2_form" model="ir.ui.view">
+        <field name="name">external.file.work.order2.form</field>
+        <field name="model">external.file.work.order2</field>
+        <field name="arch" type="xml">
+            <form string="Work Order 2">
+                <sheet>
+                    <group>
+                        <field name="order_number"/>
+                        <field name="po"/>
+                        <field name="tag"/>
+                        <field name="dealer"/>
+                        <field name="order_date"/>
+                        <field name="due_date"/>
+                        <field name="window_description"/>
+                        <field name="description"/>
+                        <field name="qty"/>
+                        <field name="line_1"/>
+                        <field name="note"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_work_order2" model="ir.actions.act_window">
+        <field name="name">Work Order 2</field>
+        <field name="res_model">external.file.work.order2</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Work Order Views -->
+    <record id="view_work_order_tree" model="ir.ui.view">
+        <field name="name">external.file.work.order.tree</field>
+        <field name="model">external.file.work.order</field>
+        <field name="arch" type="xml">
+            <list string="Work Order">
+                <field name="order_number"/>
+                <field name="po"/>
+                <field name="tag"/>
+                <field name="dealer"/>
+                <field name="order_date"/>
+                <field name="due_date"/>
+                <field name="window_description"/>
+                <field name="description"/>
+                <field name="options"/>
+                <field name="qty"/>
+                <field name="line_1"/>
+                <field name="note"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_work_order_form" model="ir.ui.view">
+        <field name="name">external.file.work.order.form</field>
+        <field name="model">external.file.work.order</field>
+        <field name="arch" type="xml">
+            <form string="Work Order">
+                <sheet>
+                    <group>
+                        <field name="order_number"/>
+                        <field name="po"/>
+                        <field name="tag"/>
+                        <field name="dealer"/>
+                        <field name="order_date"/>
+                        <field name="due_date"/>
+                        <field name="window_description"/>
+                        <field name="description"/>
+                        <field name="options"/>
+                        <field name="qty"/>
+                        <field name="line_1"/>
+                        <field name="note"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_work_order" model="ir.actions.act_window">
+        <field name="name">Work Order</field>
+        <field name="res_model">external.file.work.order</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- New Orders Views -->
+    <record id="view_new_orders_tree" model="ir.ui.view">
+        <field name="name">external.file.new.orders.tree</field>
+        <field name="model">external.file.new.orders</field>
+        <field name="arch" type="xml">
+            <list string="New Orders">
+                <field name="date"/>
+                <field name="order_number"/>
+                <field name="dealer"/>
+                <field name="po_number"/>
+                <field name="user"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_new_orders_form" model="ir.ui.view">
+        <field name="name">external.file.new.orders.form</field>
+        <field name="model">external.file.new.orders</field>
+        <field name="arch" type="xml">
+            <form string="New Orders">
+                <sheet>
+                    <group>
+                        <field name="date"/>
+                        <field name="order_number"/>
+                        <field name="dealer"/>
+                        <field name="po_number"/>
+                        <field name="user"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_new_orders" model="ir.actions.act_window">
+        <field name="name">New Orders</field>
+        <field name="res_model">external.file.new.orders</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+</odoo>

@@ -1,0 +1,2 @@
+# Icon Placeholder
+# Place your icon.png file (128x128 pixels) here for the module icon

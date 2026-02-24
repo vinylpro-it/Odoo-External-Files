@@ -1,0 +1,803 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Customer Data Views -->
+    <record id="view_customer_data_tree" model="ir.ui.view">
+        <field name="name">external.file.customer.data.tree</field>
+        <field name="model">external.file.customer.data</field>
+        <field name="arch" type="xml">
+            <list string="Customer Data">
+                <field name="acct"/>
+                <field name="name"/>
+                <field name="city"/>
+                <field name="phone"/>
+                <field name="email"/>
+                <field name="credit_limit"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_customer_data_form" model="ir.ui.view">
+        <field name="name">external.file.customer.data.form</field>
+        <field name="model">external.file.customer.data</field>
+        <field name="arch" type="xml">
+            <form string="Customer Data">
+                <sheet>
+                    <group>
+                        <group string="Basic Information">
+                            <field name="acct"/>
+                            <field name="name"/>
+                            <field name="inactive"/>
+                            <field name="sort_name"/>
+                            <field name="contact"/>
+                        </group>
+                        <group string="Contact Information">
+                            <field name="phone"/>
+                            <field name="fax"/>
+                            <field name="mobile"/>
+                            <field name="email"/>
+                            <field name="second_email"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group string="Address">
+                            <field name="address"/>
+                            <field name="city"/>
+                            <field name="prov_state"/>
+                            <field name="postal_zip"/>
+                        </group>
+                        <group string="Financial">
+                            <field name="credit_limit"/>
+                            <field name="discount_percent"/>
+                            <field name="rebate_percent"/>
+                            <field name="terms_code"/>
+                            <field name="date_opened_ymd"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group string="Tax Information">
+                            <field name="gst_yn"/>
+                            <field name="gst_rate"/>
+                            <field name="pst"/>
+                            <field name="pst_rate"/>
+                            <field name="fst"/>
+                            <field name="hst_rate"/>
+                        </group>
+                        <group string="Discounts">
+                            <field name="oceanview_door_discount"/>
+                            <field name="vista_door_discount"/>
+                            <field name="glass_discount"/>
+                            <field name="option_discount"/>
+                            <field name="discount_su_yn"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group string="Charges">
+                            <field name="white_packing_charge"/>
+                            <field name="colour_packing_charge"/>
+                            <field name="glass_only_packing"/>
+                            <field name="surcharge_percent"/>
+                        </group>
+                        <group string="Other Settings">
+                            <field name="ship_via"/>
+                            <field name="usa_account_yn"/>
+                            <field name="free_mp_lock_yn"/>
+                            <field name="mp_lock_price"/>
+                            <field name="fh_price"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group string="Days">
+                            <field name="xtra_white_days"/>
+                            <field name="xtra_color_days"/>
+                        </group>
+                        <group string="Upcharges">
+                            <field name="outside_color_8_upcharge"/>
+                            <field name="outside_color_12_upcharge"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Remarks">
+                            <group>
+                                <field name="remark_1"/>
+                                <field name="remark_2"/>
+                                <field name="remark_3"/>
+                                <field name="remark_4"/>
+                                <field name="remark_5"/>
+                            </group>
+                        </page>
+                        <page string="Settings">
+                            <group>
+                                <field name="total_only_ack_yn"/>
+                                <field name="total_only_quotes_yn"/>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_customer_data" model="ir.actions.act_window">
+        <field name="name">Customer Data</field>
+        <field name="res_model">external.file.customer.data</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Door Option Views -->
+    <record id="view_door_option_tree" model="ir.ui.view">
+        <field name="name">external.file.door.option.tree</field>
+        <field name="model">external.file.door.option</field>
+        <field name="arch" type="xml">
+            <list string="Door Option">
+                <field name="door_no"/>
+                <field name="option_number"/>
+                <field name="description"/>
+                <field name="price"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_door_option_form" model="ir.ui.view">
+        <field name="name">external.file.door.option.form</field>
+        <field name="model">external.file.door.option</field>
+        <field name="arch" type="xml">
+            <form string="Door Option">
+                <sheet>
+                    <group>
+                        <field name="door_no"/>
+                        <field name="option_number"/>
+                        <field name="description"/>
+                        <field name="price"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_door_option" model="ir.actions.act_window">
+        <field name="name">Door Option</field>
+        <field name="res_model">external.file.door.option</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Gentek Colour Views -->
+    <record id="view_gentek_colour_tree" model="ir.ui.view">
+        <field name="name">external.file.gentek.colour.tree</field>
+        <field name="model">external.file.gentek.colour</field>
+        <field name="arch" type="xml">
+            <list string="Gentek Colour">
+                <field name="gentek_no"/>
+                <field name="description"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_gentek_colour_form" model="ir.ui.view">
+        <field name="name">external.file.gentek.colour.form</field>
+        <field name="model">external.file.gentek.colour</field>
+        <field name="arch" type="xml">
+            <form string="Gentek Colour">
+                <sheet>
+                    <group>
+                        <field name="gentek_no"/>
+                        <field name="description"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_gentek_colour" model="ir.actions.act_window">
+        <field name="name">Gentek Colour</field>
+        <field name="res_model">external.file.gentek.colour</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Glass Types Views -->
+    <record id="view_glass_types_tree" model="ir.ui.view">
+        <field name="name">external.file.glass.types.tree</field>
+        <field name="model">external.file.glass.types</field>
+        <field name="arch" type="xml">
+            <list string="Glass Types">
+                <field name="glass_no"/>
+                <field name="description"/>
+                <field name="optiway_code"/>
+                <field name="discount"/>
+                <field name="available_for_outside"/>
+                <field name="available_for_middle"/>
+                <field name="available_for_inside"/>
+                <field name="price_3_mil_sf"/>
+                <field name="price_4_mil_sf"/>
+                <field name="price_5_mil_sf"/>
+                <field name="price_6_mil_sf"/>
+                <field name="mil"/>
+                <field name="purchased"/>
+                <field name="part_name"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_glass_types_form" model="ir.ui.view">
+        <field name="name">external.file.glass.types.form</field>
+        <field name="model">external.file.glass.types</field>
+        <field name="arch" type="xml">
+            <form string="Glass Types">
+                <sheet>
+                    <group>
+                        <field name="glass_no"/>
+                        <field name="description"/>
+                        <field name="optiway_code"/>
+                        <field name="discount"/>
+                        <field name="available_for_outside"/>
+                        <field name="available_for_middle"/>
+                        <field name="available_for_inside"/>
+                        <field name="price_3_mil_sf"/>
+                        <field name="price_4_mil_sf"/>
+                        <field name="price_5_mil_sf"/>
+                        <field name="price_6_mil_sf"/>
+                        <field name="mil"/>
+                        <field name="purchased"/>
+                        <field name="part_name"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_glass_types" model="ir.actions.act_window">
+        <field name="name">Glass Types</field>
+        <field name="res_model">external.file.glass.types</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Griil Types Views -->
+    <record id="view_griil_types_tree" model="ir.ui.view">
+        <field name="name">external.file.griil.types.tree</field>
+        <field name="model">external.file.griil.types</field>
+        <field name="arch" type="xml">
+            <list string="Griil Types">
+                <field name="griil_no"/>
+                <field name="description"/>
+                <field name="georgian"/>
+                <field name="type"/>
+                <field name="color"/>
+                <field name="material"/>
+                <field name="sq_f"/>
+                <field name="price"/>
+                <field name="star_price"/>
+                <field name="painted"/>
+                <field name="min"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_griil_types_form" model="ir.ui.view">
+        <field name="name">external.file.griil.types.form</field>
+        <field name="model">external.file.griil.types</field>
+        <field name="arch" type="xml">
+            <form string="Griil Types">
+                <sheet>
+                    <group>
+                        <field name="griil_no"/>
+                        <field name="description"/>
+                        <field name="georgian"/>
+                        <field name="type"/>
+                        <field name="color"/>
+                        <field name="material"/>
+                        <field name="sq_f"/>
+                        <field name="price"/>
+                        <field name="star_price"/>
+                        <field name="painted"/>
+                        <field name="min"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_griil_types" model="ir.actions.act_window">
+        <field name="name">Griil Types</field>
+        <field name="res_model">external.file.griil.types</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Kaycan Colour Views -->
+    <record id="view_kaycan_colour_tree" model="ir.ui.view">
+        <field name="name">external.file.kaycan.colour.tree</field>
+        <field name="model">external.file.kaycan.colour</field>
+        <field name="arch" type="xml">
+            <list string="Kaycan Colour">
+                <field name="kaycan_no"/>
+                <field name="description"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_kaycan_colour_form" model="ir.ui.view">
+        <field name="name">external.file.kaycan.colour.form</field>
+        <field name="model">external.file.kaycan.colour</field>
+        <field name="arch" type="xml">
+            <form string="Kaycan Colour">
+                <sheet>
+                    <group>
+                        <field name="kaycan_no"/>
+                        <field name="description"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_kaycan_colour" model="ir.actions.act_window">
+        <field name="name">Kaycan Colour</field>
+        <field name="res_model">external.file.kaycan.colour</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Misc Items Views -->
+    <record id="view_misc_items_tree" model="ir.ui.view">
+        <field name="name">external.file.misc.items.tree</field>
+        <field name="model">external.file.misc.items</field>
+        <field name="arch" type="xml">
+            <list string="Misc Items">
+                <field name="misc_number"/>
+                <field name="description"/>
+                <field name="price"/>
+                <field name="u_m"/>
+                <field name="discountable"/>
+                <field name="code"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_misc_items_form" model="ir.ui.view">
+        <field name="name">external.file.misc.items.form</field>
+        <field name="model">external.file.misc.items</field>
+        <field name="arch" type="xml">
+            <form string="Misc Items">
+                <sheet>
+                    <group>
+                        <field name="misc_number"/>
+                        <field name="description"/>
+                        <field name="price"/>
+                        <field name="u_m"/>
+                        <field name="discountable"/>
+                        <field name="code"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_misc_items" model="ir.actions.act_window">
+        <field name="name">Misc Items</field>
+        <field name="res_model">external.file.misc.items</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Option Table Views -->
+    <record id="view_option_table_tree" model="ir.ui.view">
+        <field name="name">external.file.option.table.tree</field>
+        <field name="model">external.file.option.table</field>
+        <field name="arch" type="xml">
+            <list string="Option Table">
+                <field name="no"/>
+                <field name="input_size"/>
+                <field name="short_code"/>
+                <field name="type"/>
+                <field name="sm_casing"/>
+                <field name="lg_casing"/>
+                <field name="painted_inside"/>
+                <field name="painted_outside"/>
+                <field name="rosette"/>
+                <field name="xtra_number"/>
+                <field name="description"/>
+                <field name="mat_code"/>
+                <field name="pricing_width"/>
+                <field name="width_qty"/>
+                <field name="pricing_ht"/>
+                <field name="ht_qty"/>
+                <field name="stained"/>
+                <field name="white_price"/>
+                <field name="colour_price"/>
+                <field name="stain_price"/>
+                <field name="lin_fix_sq"/>
+                <field name="cutting_width"/>
+                <field name="cutting_ht"/>
+                <field name="bm_size_width"/>
+                <field name="bm_size_ht"/>
+                <field name="urban"/>
+                <field name="urban_material"/>
+                <field name="urban_model"/>
+                <field name="urban_part"/>
+                <field name="urban_code"/>
+                <field name="second_urban_folder"/>
+                <field name="bins"/>
+                <field name="outs_painted_price"/>
+                <field name="inside_painted_price"/>
+                <field name="outs_stain_price"/>
+                <field name="inside_stain_price"/>
+                <field name="report"/>
+                <field name="casing_type"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_option_table_form" model="ir.ui.view">
+        <field name="name">external.file.option.table.form</field>
+        <field name="model">external.file.option.table</field>
+        <field name="arch" type="xml">
+            <form string="Option Table">
+                <sheet>
+                    <group>
+                        <field name="no"/>
+                        <field name="input_size"/>
+                        <field name="short_code"/>
+                        <field name="type"/>
+                        <field name="sm_casing"/>
+                        <field name="lg_casing"/>
+                        <field name="painted_inside"/>
+                        <field name="painted_outside"/>
+                        <field name="rosette"/>
+                        <field name="xtra_number"/>
+                        <field name="description"/>
+                        <field name="mat_code"/>
+                        <field name="pricing_width"/>
+                        <field name="width_qty"/>
+                        <field name="pricing_ht"/>
+                        <field name="ht_qty"/>
+                        <field name="stained"/>
+                        <field name="white_price"/>
+                        <field name="colour_price"/>
+                        <field name="stain_price"/>
+                        <field name="lin_fix_sq"/>
+                        <field name="cutting_width"/>
+                        <field name="cutting_ht"/>
+                        <field name="bm_size_width"/>
+                        <field name="bm_size_ht"/>
+                        <field name="urban"/>
+                        <field name="urban_material"/>
+                        <field name="urban_model"/>
+                        <field name="urban_part"/>
+                        <field name="urban_code"/>
+                        <field name="second_urban_folder"/>
+                        <field name="bins"/>
+                        <field name="outs_painted_price"/>
+                        <field name="inside_painted_price"/>
+                        <field name="outs_stain_price"/>
+                        <field name="inside_stain_price"/>
+                        <field name="report"/>
+                        <field name="casing_type"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_option_table" model="ir.actions.act_window">
+        <field name="name">Option Table</field>
+        <field name="res_model">external.file.option.table</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Pane Energy Values Views -->
+    <record id="view_pane_energy_values_tree" model="ir.ui.view">
+        <field name="name">external.file.pane.energy.values.tree</field>
+        <field name="model">external.file.pane.energy.values</field>
+        <field name="arch" type="xml">
+            <list string="Pane Energy Values">
+                <field name="window_type"/>
+                <field name="d_t"/>
+                <field name="outs_pane_number"/>
+                <field name="middle_pane_number"/>
+                <field name="inside_pane_number"/>
+                <field name="zone"/>
+                <field name="u_value"/>
+                <field name="solar_heat_gain"/>
+                <field name="visual_transmittance"/>
+                <field name="energy_rating"/>
+                <field name="energy_star_certified_yn"/>
+                <field name="nrcan_reference_number"/>
+                <field name="layers_of_glazing"/>
+                <field name="model_glazing_description"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_pane_energy_values_form" model="ir.ui.view">
+        <field name="name">external.file.pane.energy.values.form</field>
+        <field name="model">external.file.pane.energy.values</field>
+        <field name="arch" type="xml">
+            <form string="Pane Energy Values">
+                <sheet>
+                    <group>
+                        <field name="window_type"/>
+                        <field name="d_t"/>
+                        <field name="outs_pane_number"/>
+                        <field name="middle_pane_number"/>
+                        <field name="inside_pane_number"/>
+                        <field name="zone"/>
+                        <field name="u_value"/>
+                        <field name="solar_heat_gain"/>
+                        <field name="visual_transmittance"/>
+                        <field name="energy_rating"/>
+                        <field name="energy_star_certified_yn"/>
+                        <field name="nrcan_reference_number"/>
+                        <field name="layers_of_glazing"/>
+                        <field name="model_glazing_description"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_pane_energy_values" model="ir.actions.act_window">
+        <field name="name">Pane Energy Values</field>
+        <field name="res_model">external.file.pane.energy.values</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Patio Door Views -->
+    <record id="view_patio_door_tree" model="ir.ui.view">
+        <field name="name">external.file.patio.door.tree</field>
+        <field name="model">external.file.patio.door</field>
+        <field name="arch" type="xml">
+            <list string="Patio Door">
+                <field name="no"/>
+                <field name="description"/>
+                <field name="price"/>
+                <field name="stock_door"/>
+                <field name="manufacturer"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_patio_door_form" model="ir.ui.view">
+        <field name="name">external.file.patio.door.form</field>
+        <field name="model">external.file.patio.door</field>
+        <field name="arch" type="xml">
+            <form string="Patio Door">
+                <sheet>
+                    <group>
+                        <field name="no"/>
+                        <field name="description"/>
+                        <field name="price"/>
+                        <field name="stock_door"/>
+                        <field name="manufacturer"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_patio_door" model="ir.actions.act_window">
+        <field name="name">Patio Door</field>
+        <field name="res_model">external.file.patio.door</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Stain Colour Views -->
+    <record id="view_stain_colour_tree" model="ir.ui.view">
+        <field name="name">external.file.stain.colour.tree</field>
+        <field name="model">external.file.stain.colour</field>
+        <field name="arch" type="xml">
+            <list string="Stain Colour">
+                <field name="stain_no"/>
+                <field name="description"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_stain_colour_form" model="ir.ui.view">
+        <field name="name">external.file.stain.colour.form</field>
+        <field name="model">external.file.stain.colour</field>
+        <field name="arch" type="xml">
+            <form string="Stain Colour">
+                <sheet>
+                    <group>
+                        <field name="stain_no"/>
+                        <field name="description"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_stain_colour" model="ir.actions.act_window">
+        <field name="name">Stain Colour</field>
+        <field name="res_model">external.file.stain.colour</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Window Items Views -->
+    <record id="view_window_items_tree" model="ir.ui.view">
+        <field name="name">external.file.window.items.tree</field>
+        <field name="model">external.file.window.items</field>
+        <field name="arch" type="xml">
+            <list string="Window Items">
+                <field name="item_number"/>
+                <field name="item_description"/>
+                <field name="item_type"/>
+                <field name="group_number"/>
+                <field name="outside_color"/>
+                <field name="urban_output"/>
+                <field name="inside_color"/>
+                <field name="painted_price_outside"/>
+                <field name="painted_price_inside"/>
+                <field name="stain_price_outside"/>
+                <field name="stain_price_inside"/>
+                <field name="urban_material"/>
+                <field name="urban_model"/>
+                <field name="urban_part"/>
+                <field name="urban_code_digit"/>
+                <field name="urban_bins"/>
+                <field name="urban_csv_file_name"/>
+                <field name="urban_width_label"/>
+                <field name="urban_ht_label"/>
+                <field name="urban_item_size_for_barcode"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_window_items_form" model="ir.ui.view">
+        <field name="name">external.file.window.items.form</field>
+        <field name="model">external.file.window.items</field>
+        <field name="arch" type="xml">
+            <form string="Window Items">
+                <sheet>
+                    <group>
+                        <field name="item_number"/>
+                        <field name="item_description"/>
+                        <field name="item_type"/>
+                        <field name="group_number"/>
+                        <field name="outside_color"/>
+                        <field name="urban_output"/>
+                        <field name="inside_color"/>
+                        <field name="painted_price_outside"/>
+                        <field name="painted_price_inside"/>
+                        <field name="stain_price_outside"/>
+                        <field name="stain_price_inside"/>
+                        <field name="urban_material"/>
+                        <field name="urban_model"/>
+                        <field name="urban_part"/>
+                        <field name="urban_code_digit"/>
+                        <field name="urban_bins"/>
+                        <field name="urban_csv_file_name"/>
+                        <field name="urban_width_label"/>
+                        <field name="urban_ht_label"/>
+                        <field name="urban_item_size_for_barcode"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_window_items" model="ir.actions.act_window">
+        <field name="name">Window Items</field>
+        <field name="res_model">external.file.window.items</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Window Price Views -->
+    <record id="view_window_price_tree" model="ir.ui.view">
+        <field name="name">external.file.window.price.tree</field>
+        <field name="model">external.file.window.price</field>
+        <field name="arch" type="xml">
+            <list string="Window Price">
+                <field name="code"/>
+                <field name="up_to_sf_1"/>
+                <field name="white_1"/>
+                <field name="custom_1"/>
+                <field name="up_to_sf_2"/>
+                <field name="white_2"/>
+                <field name="custom_2"/>
+                <field name="up_to_sf_3"/>
+                <field name="white_3"/>
+                <field name="custom_3"/>
+                <field name="up_to_sf_4"/>
+                <field name="white_4"/>
+                <field name="custom_4"/>
+                <field name="up_to_sf_5"/>
+                <field name="white_5"/>
+                <field name="custom_5"/>
+                <field name="up_to_sf_6"/>
+                <field name="white_6"/>
+                <field name="custom_6"/>
+                <field name="up_to_sf_7"/>
+                <field name="white_7"/>
+                <field name="custom_7"/>
+                <field name="up_to_sf_8"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_window_price_form" model="ir.ui.view">
+        <field name="name">external.file.window.price.form</field>
+        <field name="model">external.file.window.price</field>
+        <field name="arch" type="xml">
+            <form string="Window Price">
+                <sheet>
+                    <group>
+                        <field name="code"/>
+                        <field name="up_to_sf_1"/>
+                        <field name="white_1"/>
+                        <field name="custom_1"/>
+                        <field name="up_to_sf_2"/>
+                        <field name="white_2"/>
+                        <field name="custom_2"/>
+                        <field name="up_to_sf_3"/>
+                        <field name="white_3"/>
+                        <field name="custom_3"/>
+                        <field name="up_to_sf_4"/>
+                        <field name="white_4"/>
+                        <field name="custom_4"/>
+                        <field name="up_to_sf_5"/>
+                        <field name="white_5"/>
+                        <field name="custom_5"/>
+                        <field name="up_to_sf_6"/>
+                        <field name="white_6"/>
+                        <field name="custom_6"/>
+                        <field name="up_to_sf_7"/>
+                        <field name="white_7"/>
+                        <field name="custom_7"/>
+                        <field name="up_to_sf_8"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_window_price" model="ir.actions.act_window">
+        <field name="name">Window Price</field>
+        <field name="res_model">external.file.window.price</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Window Types Views -->
+    <record id="view_window_types_tree" model="ir.ui.view">
+        <field name="name">external.file.window.types.tree</field>
+        <field name="model">external.file.window.types</field>
+        <field name="arch" type="xml">
+            <list string="Window Types">
+                <field name="type"/>
+                <field name="description"/>
+                <field name="max_wid"/>
+                <field name="min_wid"/>
+                <field name="max_ht"/>
+                <field name="min_ht"/>
+                <field name="fh"/>
+                <field name="style"/>
+                <field name="price_code"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_window_types_form" model="ir.ui.view">
+        <field name="name">external.file.window.types.form</field>
+        <field name="model">external.file.window.types</field>
+        <field name="arch" type="xml">
+            <form string="Window Types">
+                <sheet>
+                    <group>
+                        <field name="type"/>
+                        <field name="description"/>
+                        <field name="max_wid"/>
+                        <field name="min_wid"/>
+                        <field name="max_ht"/>
+                        <field name="min_ht"/>
+                        <field name="fh"/>
+                        <field name="style"/>
+                        <field name="price_code"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_window_types" model="ir.actions.act_window">
+        <field name="name">Window Types</field>
+        <field name="res_model">external.file.window.types</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+</odoo>

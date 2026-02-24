@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Casing Cutting Views -->
+    <record id="view_casing_cutting_tree" model="ir.ui.view">
+        <field name="name">external.file.casing.cutting.tree</field>
+        <field name="model">external.file.casing.cutting</field>
+        <field name="arch" type="xml">
+            <list string="Casing Cutting">
+                <field name="order"/>
+                <field name="order_line"/>
+                <field name="window"/>
+                <field name="windows_size"/>
+                <field name="material"/>
+                <field name="company"/>
+                <field name="po"/>
+                <field name="date"/>
+                <field name="time"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_casing_cutting_form" model="ir.ui.view">
+        <field name="name">external.file.casing.cutting.form</field>
+        <field name="model">external.file.casing.cutting</field>
+        <field name="arch" type="xml">
+            <form string="Casing Cutting">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="order"/>
+                            <field name="order_line"/>
+                            <field name="window"/>
+                            <field name="windows_size"/>
+                            <field name="material"/>
+                            <field name="label"/>
+                            <field name="bin"/>
+                            <field name="h_w"/>
+                        </group>
+                        <group>
+                            <field name="rossette"/>
+                            <field name="casing_line"/>
+                            <field name="company"/>
+                            <field name="po"/>
+                            <field name="date"/>
+                            <field name="time"/>
+                            <field name="user"/>
+                            <field name="id_external"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_casing_cutting" model="ir.actions.act_window">
+        <field name="name">Casing Cutting</field>
+        <field name="res_model">external.file.casing.cutting</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Extension Cutting Views -->
+    <record id="view_extension_cutting_tree" model="ir.ui.view">
+        <field name="name">external.file.extension.cutting.tree</field>
+        <field name="model">external.file.extension.cutting</field>
+        <field name="arch" type="xml">
+            <list string="Extension Cutting">
+                <field name="order"/>
+                <field name="order_line"/>
+                <field name="window"/>
+                <field name="windows_size"/>
+                <field name="material"/>
+                <field name="company"/>
+                <field name="po"/>
+                <field name="date"/>
+                <field name="time"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_extension_cutting_form" model="ir.ui.view">
+        <field name="name">external.file.extension.cutting.form</field>
+        <field name="model">external.file.extension.cutting</field>
+        <field name="arch" type="xml">
+            <form string="Extension Cutting">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="order"/>
+                            <field name="order_line"/>
+                            <field name="window"/>
+                            <field name="windows_size"/>
+                            <field name="material"/>
+                            <field name="label"/>
+                            <field name="bin"/>
+                            <field name="h_w"/>
+                        </group>
+                        <group>
+                            <field name="rossette"/>
+                            <field name="casing_line"/>
+                            <field name="company"/>
+                            <field name="po"/>
+                            <field name="date"/>
+                            <field name="time"/>
+                            <field name="user"/>
+                            <field name="id_external"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_extension_cutting" model="ir.actions.act_window">
+        <field name="name">Extension Cutting</field>
+        <field name="res_model">external.file.extension.cutting</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Frames Cutting Views -->
+    <record id="view_frames_cutting_tree" model="ir.ui.view">
+        <field name="name">external.file.frames.cutting.tree</field>
+        <field name="model">external.file.frames.cutting</field>
+        <field name="arch" type="xml">
+            <list string="Frames Cutting">
+                <field name="name"/>
+                <field name="data"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_frames_cutting_form" model="ir.ui.view">
+        <field name="name">external.file.frames.cutting.form</field>
+        <field name="model">external.file.frames.cutting</field>
+        <field name="arch" type="xml">
+            <form string="Frames Cutting">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="data"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_frames_cutting" model="ir.actions.act_window">
+        <field name="name">Frames Cutting</field>
+        <field name="res_model">external.file.frames.cutting</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Glass Report Views -->
+    <record id="view_glass_report_tree" model="ir.ui.view">
+        <field name="name">external.file.glass.report.tree</field>
+        <field name="model">external.file.glass.report</field>
+        <field name="arch" type="xml">
+            <list string="Glass Report">
+                <field name="order"/>
+                <field name="order_line"/>
+                <field name="window"/>
+                <field name="windows_size"/>
+                <field name="material"/>
+                <field name="company"/>
+                <field name="po"/>
+                <field name="date"/>
+                <field name="time"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_glass_report_form" model="ir.ui.view">
+        <field name="name">external.file.glass.report.form</field>
+        <field name="model">external.file.glass.report</field>
+        <field name="arch" type="xml">
+            <form string="Glass Report">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="order"/>
+                            <field name="order_line"/>
+                            <field name="window"/>
+                            <field name="windows_size"/>
+                            <field name="material"/>
+                            <field name="label"/>
+                            <field name="bin"/>
+                            <field name="h_w"/>
+                        </group>
+                        <group>
+                            <field name="rossette"/>
+                            <field name="casing_line"/>
+                            <field name="company"/>
+                            <field name="po"/>
+                            <field name="date"/>
+                            <field name="time"/>
+                            <field name="user"/>
+                            <field name="id_external"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_glass_report" model="ir.actions.act_window">
+        <field name="name">Glass Report</field>
+        <field name="res_model">external.file.glass.report</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Mullion Cutting Views -->
+    <record id="view_mullion_cutting_tree" model="ir.ui.view">
+        <field name="name">external.file.mullion.cutting.tree</field>
+        <field name="model">external.file.mullion.cutting</field>
+        <field name="arch" type="xml">
+            <list string="Mullion Cutting">
+                <field name="order"/>
+                <field name="order_line"/>
+                <field name="window"/>
+                <field name="windows_size"/>
+                <field name="material"/>
+                <field name="company"/>
+                <field name="po"/>
+                <field name="date"/>
+                <field name="time"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_mullion_cutting_form" model="ir.ui.view">
+        <field name="name">external.file.mullion.cutting.form</field>
+        <field name="model">external.file.mullion.cutting</field>
+        <field name="arch" type="xml">
+            <form string="Mullion Cutting">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="order"/>
+                            <field name="order_line"/>
+                            <field name="window"/>
+                            <field name="windows_size"/>
+                            <field name="material"/>
+                            <field name="label"/>
+                            <field name="bin"/>
+                            <field name="h_w"/>
+                        </group>
+                        <group>
+                            <field name="rossette"/>
+                            <field name="casing_line"/>
+                            <field name="company"/>
+                            <field name="po"/>
+                            <field name="date"/>
+                            <field name="time"/>
+                            <field name="user"/>
+                            <field name="id_external"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_mullion_cutting" model="ir.actions.act_window">
+        <field name="name">Mullion Cutting</field>
+        <field name="res_model">external.file.mullion.cutting</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Screen Cutting Views -->
+    <record id="view_screen_cutting_tree" model="ir.ui.view">
+        <field name="name">external.file.screen.cutting.tree</field>
+        <field name="model">external.file.screen.cutting</field>
+        <field name="arch" type="xml">
+            <list string="Screen Cutting">
+                <field name="order"/>
+                <field name="order_line"/>
+                <field name="window"/>
+                <field name="windows_size"/>
+                <field name="material"/>
+                <field name="company"/>
+                <field name="po"/>
+                <field name="date"/>
+                <field name="time"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_screen_cutting_form" model="ir.ui.view">
+        <field name="name">external.file.screen.cutting.form</field>
+        <field name="model">external.file.screen.cutting</field>
+        <field name="arch" type="xml">
+            <form string="Screen Cutting">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="order"/>
+                            <field name="order_line"/>
+                            <field name="window"/>
+                            <field name="windows_size"/>
+                            <field name="material"/>
+                            <field name="label"/>
+                            <field name="bin"/>
+                            <field name="h_w"/>
+                        </group>
+                        <group>
+                            <field name="rossette"/>
+                            <field name="casing_line"/>
+                            <field name="company"/>
+                            <field name="po"/>
+                            <field name="date"/>
+                            <field name="time"/>
+                            <field name="user"/>
+                            <field name="id_external"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_screen_cutting" model="ir.actions.act_window">
+        <field name="name">Screen Cutting</field>
+        <field name="res_model">external.file.screen.cutting</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Stop Cutting Views -->
+    <record id="view_stop_cutting_tree" model="ir.ui.view">
+        <field name="name">external.file.stop.cutting.tree</field>
+        <field name="model">external.file.stop.cutting</field>
+        <field name="arch" type="xml">
+            <list string="Stop Cutting">
+                <field name="order"/>
+                <field name="order_line"/>
+                <field name="window"/>
+                <field name="windows_size"/>
+                <field name="material"/>
+                <field name="company"/>
+                <field name="po"/>
+                <field name="date"/>
+                <field name="time"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_stop_cutting_form" model="ir.ui.view">
+        <field name="name">external.file.stop.cutting.form</field>
+        <field name="model">external.file.stop.cutting</field>
+        <field name="arch" type="xml">
+            <form string="Stop Cutting">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="order"/>
+                            <field name="order_line"/>
+                            <field name="window"/>
+                            <field name="windows_size"/>
+                            <field name="material"/>
+                            <field name="label"/>
+                            <field name="bin"/>
+                            <field name="h_w"/>
+                        </group>
+                        <group>
+                            <field name="rossette"/>
+                            <field name="casing_line"/>
+                            <field name="company"/>
+                            <field name="po"/>
+                            <field name="date"/>
+                            <field name="time"/>
+                            <field name="user"/>
+                            <field name="id_external"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_stop_cutting" model="ir.actions.act_window">
+        <field name="name">Stop Cutting</field>
+        <field name="res_model">external.file.stop.cutting</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+</odoo>

@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Casing Log Views -->
+    <record id="view_casing_log_tree" model="ir.ui.view">
+        <field name="name">external.file.casing.log.tree</field>
+        <field name="model">external.file.casing.log</field>
+        <field name="arch" type="xml">
+            <list string="Casing Log">
+                <field name="size"/>
+                <field name="h_and_w"/>
+                <field name="bin"/>
+                <field name="line_number"/>
+                <field name="profile_type"/>
+                <field name="label"/>
+                <field name="order_number"/>
+                <field name="window_type"/>
+                <field name="window_size"/>
+                <field name="window_line"/>
+                <field name="ot"/>
+                <field name="colour_in"/>
+                <field name="colour_out"/>
+                <field name="rubber_colour"/>
+                <field name="company_name"/>
+                <field name="customer_po"/>
+                <field name="casing_id"/>
+                <field name="date"/>
+                <field name="time"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_casing_log_form" model="ir.ui.view">
+        <field name="name">external.file.casing.log.form</field>
+        <field name="model">external.file.casing.log</field>
+        <field name="arch" type="xml">
+            <form string="Casing Log">
+                <sheet>
+                    <group>
+                        <field name="size"/>
+                        <field name="h_and_w"/>
+                        <field name="bin"/>
+                        <field name="line_number"/>
+                        <field name="profile_type"/>
+                        <field name="label"/>
+                        <field name="order_number"/>
+                        <field name="window_type"/>
+                        <field name="window_size"/>
+                        <field name="window_line"/>
+                        <field name="ot"/>
+                        <field name="colour_in"/>
+                        <field name="colour_out"/>
+                        <field name="rubber_colour"/>
+                        <field name="company_name"/>
+                        <field name="customer_po"/>
+                        <field name="casing_id"/>
+                        <field name="date"/>
+                        <field name="time"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_casing_log" model="ir.actions.act_window">
+        <field name="name">Casing Log</field>
+        <field name="res_model">external.file.casing.log</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Extention Log Views -->
+    <record id="view_extention_log_tree" model="ir.ui.view">
+        <field name="name">external.file.extention.log.tree</field>
+        <field name="model">external.file.extention.log</field>
+        <field name="arch" type="xml">
+            <list string="Extention Log">
+                <field name="size"/>
+                <field name="h_and_w"/>
+                <field name="bin"/>
+                <field name="line_number"/>
+                <field name="profile_type"/>
+                <field name="label"/>
+                <field name="order_number"/>
+                <field name="window_type"/>
+                <field name="window_size"/>
+                <field name="window_line"/>
+                <field name="ot"/>
+                <field name="colour_in"/>
+                <field name="colour_out"/>
+                <field name="rubber_colour"/>
+                <field name="company_name"/>
+                <field name="customer_po"/>
+                <field name="casing_id"/>
+                <field name="date"/>
+                <field name="time"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_extention_log_form" model="ir.ui.view">
+        <field name="name">external.file.extention.log.form</field>
+        <field name="model">external.file.extention.log</field>
+        <field name="arch" type="xml">
+            <form string="Extention Log">
+                <sheet>
+                    <group>
+                        <field name="size"/>
+                        <field name="h_and_w"/>
+                        <field name="bin"/>
+                        <field name="line_number"/>
+                        <field name="profile_type"/>
+                        <field name="label"/>
+                        <field name="order_number"/>
+                        <field name="window_type"/>
+                        <field name="window_size"/>
+                        <field name="window_line"/>
+                        <field name="ot"/>
+                        <field name="colour_in"/>
+                        <field name="colour_out"/>
+                        <field name="rubber_colour"/>
+                        <field name="company_name"/>
+                        <field name="customer_po"/>
+                        <field name="casing_id"/>
+                        <field name="date"/>
+                        <field name="time"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_extention_log" model="ir.actions.act_window">
+        <field name="name">Extention Log</field>
+        <field name="res_model">external.file.extention.log</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Glasstop Log Views -->
+    <record id="view_glasstop_log_tree" model="ir.ui.view">
+        <field name="name">external.file.glasstop.log.tree</field>
+        <field name="model">external.file.glasstop.log</field>
+        <field name="arch" type="xml">
+            <list string="Glasstop Log">
+                <field name="size"/>
+                <field name="h_and_w"/>
+                <field name="bin"/>
+                <field name="line_number"/>
+                <field name="profile_type"/>
+                <field name="label"/>
+                <field name="order_number"/>
+                <field name="window_type"/>
+                <field name="window_size"/>
+                <field name="window_line"/>
+                <field name="ot"/>
+                <field name="colour_in"/>
+                <field name="colour_out"/>
+                <field name="rubber_colour"/>
+                <field name="company_name"/>
+                <field name="customer_po"/>
+                <field name="casing_id"/>
+                <field name="date"/>
+                <field name="time"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_glasstop_log_form" model="ir.ui.view">
+        <field name="name">external.file.glasstop.log.form</field>
+        <field name="model">external.file.glasstop.log</field>
+        <field name="arch" type="xml">
+            <form string="Glasstop Log">
+                <sheet>
+                    <group>
+                        <field name="size"/>
+                        <field name="h_and_w"/>
+                        <field name="bin"/>
+                        <field name="line_number"/>
+                        <field name="profile_type"/>
+                        <field name="label"/>
+                        <field name="order_number"/>
+                        <field name="window_type"/>
+                        <field name="window_size"/>
+                        <field name="window_line"/>
+                        <field name="ot"/>
+                        <field name="colour_in"/>
+                        <field name="colour_out"/>
+                        <field name="rubber_colour"/>
+                        <field name="company_name"/>
+                        <field name="customer_po"/>
+                        <field name="casing_id"/>
+                        <field name="date"/>
+                        <field name="time"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_glasstop_log" model="ir.actions.act_window">
+        <field name="name">Glasstop Log</field>
+        <field name="res_model">external.file.glasstop.log</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Opt Label Views -->
+    <record id="view_opt_label_tree" model="ir.ui.view">
+        <field name="name">external.file.opt.label.tree</field>
+        <field name="model">external.file.opt.label</field>
+        <field name="arch" type="xml">
+            <list string="Opt Label">
+                <field name="print_sequence"/>
+                <field name="order_number"/>
+                <field name="ot"/>
+                <field name="spacer"/>
+                <field name="window_type"/>
+                <field name="barcode"/>
+                <field name="company_name"/>
+                <field name="piece_id"/>
+                <field name="width"/>
+                <field name="height"/>
+                <field name="glass_type"/>
+                <field name="nrc"/>
+                <field name="chambers"/>
+                <field name="model"/>
+                <field name="u_factor"/>
+                <field name="shgc"/>
+                <field name="vt"/>
+                <field name="er"/>
+                <field name="grill_type"/>
+                <field name="energy_star"/>
+                <field name="model2"/>
+                <field name="date"/>
+                <field name="time"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_opt_label_form" model="ir.ui.view">
+        <field name="name">external.file.opt.label.form</field>
+        <field name="model">external.file.opt.label</field>
+        <field name="arch" type="xml">
+            <form string="Opt Label">
+                <sheet>
+                    <group>
+                        <field name="print_sequence"/>
+                        <field name="order_number"/>
+                        <field name="ot"/>
+                        <field name="spacer"/>
+                        <field name="window_type"/>
+                        <field name="barcode"/>
+                        <field name="company_name"/>
+                        <field name="piece_id"/>
+                        <field name="width"/>
+                        <field name="height"/>
+                        <field name="glass_type"/>
+                        <field name="nrc"/>
+                        <field name="chambers"/>
+                        <field name="model"/>
+                        <field name="u_factor"/>
+                        <field name="shgc"/>
+                        <field name="vt"/>
+                        <field name="er"/>
+                        <field name="grill_type"/>
+                        <field name="energy_star"/>
+                        <field name="model2"/>
+                        <field name="date"/>
+                        <field name="time"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_opt_label" model="ir.actions.act_window">
+        <field name="name">Opt Label</field>
+        <field name="res_model">external.file.opt.label</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Screen Log Views -->
+    <record id="view_screen_log_tree" model="ir.ui.view">
+        <field name="name">external.file.screen.log.tree</field>
+        <field name="model">external.file.screen.log</field>
+        <field name="arch" type="xml">
+            <list string="Screen Log">
+                <field name="size"/>
+                <field name="h_and_w"/>
+                <field name="bin"/>
+                <field name="line_number"/>
+                <field name="profile_type"/>
+                <field name="label"/>
+                <field name="order_number"/>
+                <field name="window_type"/>
+                <field name="window_size"/>
+                <field name="window_line"/>
+                <field name="ot"/>
+                <field name="colour_in"/>
+                <field name="colour_out"/>
+                <field name="rubber_colour"/>
+                <field name="company_name"/>
+                <field name="customer_po"/>
+                <field name="casing_id"/>
+                <field name="date"/>
+                <field name="time"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_screen_log_form" model="ir.ui.view">
+        <field name="name">external.file.screen.log.form</field>
+        <field name="model">external.file.screen.log</field>
+        <field name="arch" type="xml">
+            <form string="Screen Log">
+                <sheet>
+                    <group>
+                        <field name="size"/>
+                        <field name="h_and_w"/>
+                        <field name="bin"/>
+                        <field name="line_number"/>
+                        <field name="profile_type"/>
+                        <field name="label"/>
+                        <field name="order_number"/>
+                        <field name="window_type"/>
+                        <field name="window_size"/>
+                        <field name="window_line"/>
+                        <field name="ot"/>
+                        <field name="colour_in"/>
+                        <field name="colour_out"/>
+                        <field name="rubber_colour"/>
+                        <field name="company_name"/>
+                        <field name="customer_po"/>
+                        <field name="casing_id"/>
+                        <field name="date"/>
+                        <field name="time"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_screen_log" model="ir.actions.act_window">
+        <field name="name">Screen Log</field>
+        <field name="res_model">external.file.screen.log</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Urban Cutting Views -->
+    <record id="view_urban_cutting_tree" model="ir.ui.view">
+        <field name="name">external.file.urban.cutting.tree</field>
+        <field name="model">external.file.urban.cutting</field>
+        <field name="arch" type="xml">
+            <list string="Urban Cutting">
+                <field name="name"/>
+                <field name="data"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_urban_cutting_form" model="ir.ui.view">
+        <field name="name">external.file.urban.cutting.form</field>
+        <field name="model">external.file.urban.cutting</field>
+        <field name="arch" type="xml">
+            <form string="Urban Cutting">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="data"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_urban_cutting" model="ir.actions.act_window">
+        <field name="name">Urban Cutting</field>
+        <field name="res_model">external.file.urban.cutting</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Wrapping Views -->
+    <record id="view_wrapping_tree" model="ir.ui.view">
+        <field name="name">external.file.wrapping.tree</field>
+        <field name="model">external.file.wrapping</field>
+        <field name="arch" type="xml">
+            <list string="Wrapping">
+                <field name="name"/>
+                <field name="data"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_wrapping_form" model="ir.ui.view">
+        <field name="name">external.file.wrapping.form</field>
+        <field name="model">external.file.wrapping</field>
+        <field name="arch" type="xml">
+            <form string="Wrapping">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="data"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_wrapping" model="ir.actions.act_window">
+        <field name="name">Wrapping</field>
+        <field name="res_model">external.file.wrapping</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+</odoo>
